@@ -4,6 +4,28 @@
 // 카드 문구는 한국어가 기준이고, en/ja 칸에 영어·일본어를 둔다(키워드는 아래 GAME_TAGS).
 var GAMES = [
   {
+    id: 'abyss',
+    title: '심연의 기사',
+    pitch: '그은 방향으로 돌진해 연달아 베며 심연을 내려가는 다크 판타지 액션. 쓰러지면 아들이, 손자가 대를 잇는다',
+    goal: '대를 이어 더 깊은 층까지 내려가기',
+    rules: ['화면을 그으면 그 방향으로 돌진·연쇄 공격, 오른쪽 아래 버튼으로 특수 공격', '층마다 적을 모두 쓰러뜨리면 출구가 열리고, 4·10·20층에는 보스', '떨어진 장비는 대장간에서 착용·분해·강화, 보관함에 넣은 것만 죽어도 남는다'],
+    tags: ['1명', '가로 화면', '액션', '로그라이크'],
+    url: 'https://woomars.github.io/abyss/',
+    en: {
+      title: 'Knight of the Abyss',
+      pitch: 'Dark fantasy action: dash where you swipe, chain your slashes and descend the abyss. When you fall, your son, then your grandson, carries on',
+      goal: 'Carry the bloodline to deeper floors',
+      rules: ['Swipe to dash and chain attacks that way; bottom-right button for a special attack', 'Defeat every enemy on a floor to open the exit; bosses on floors 4, 10 and 20', 'Equip, salvage or upgrade drops at the forge; only stored items survive death'],
+    },
+    ja: {
+      title: '深淵の騎士',
+      pitch: 'なぞった方向へ突進して連続で斬り、深淵を降りていくダークファンタジーアクション。倒れても息子が、孫が跡を継ぐ',
+      goal: '代を重ねてより深い階層へ',
+      rules: ['画面をなぞるとその方向へ突進・連続攻撃、右下のボタンで特殊攻撃', '階の敵を全滅させると出口が開き、4・10・20階にはボス', '拾った装備は鍛冶場で装備・分解・強化、保管庫の物だけが死後も残る'],
+    },
+    art: true, // 카드 그림이 게임 픽셀 아트로 만든 임시 타이틀 그림(390×844). shoot.mjs 가 전체 다시 찍기 때 건너뜀
+  },
+  {
     id: 'paper-airplane',
     title: '종이비행기 공중전',
     pitch: '색색의 종이비행기를 실제 같은 비행 물리로 모는 3D 공중전',
@@ -128,28 +150,6 @@ var GAMES = [
       goal: '10年後の資産を最大に',
       rules: ['開始資金と開始日を決める', '韓国・米国の400銘柄を売買', '投資記録で腕前を比べる'],
     },
-  },
-  {
-    id: 'abyss',
-    title: '심연의 기사',
-    pitch: '그은 방향으로 돌진해 연달아 베며 심연을 내려가는 다크 판타지 액션. 쓰러지면 아들이, 손자가 대를 잇는다',
-    goal: '대를 이어 더 깊은 층까지 내려가기',
-    rules: ['화면을 그으면 그 방향으로 돌진·연쇄 공격, 오른쪽 아래 버튼으로 특수 공격', '층마다 적을 모두 쓰러뜨리면 출구가 열리고, 4·10·20층에는 보스', '떨어진 장비는 대장간에서 착용·분해·강화, 보관함에 넣은 것만 죽어도 남는다'],
-    tags: ['1명', '가로 화면', '액션', '로그라이크'],
-    url: 'https://woomars.github.io/abyss/',
-    en: {
-      title: 'Knight of the Abyss',
-      pitch: 'Dark fantasy action: dash where you swipe, chain your slashes and descend the abyss. When you fall, your son, then your grandson, carries on',
-      goal: 'Carry the bloodline to deeper floors',
-      rules: ['Swipe to dash and chain attacks that way; bottom-right button for a special attack', 'Defeat every enemy on a floor to open the exit; bosses on floors 4, 10 and 20', 'Equip, salvage or upgrade drops at the forge; only stored items survive death'],
-    },
-    ja: {
-      title: '深淵の騎士',
-      pitch: 'なぞった方向へ突進して連続で斬り、深淵を降りていくダークファンタジーアクション。倒れても息子が、孫が跡を継ぐ',
-      goal: '代を重ねてより深い階層へ',
-      rules: ['画面をなぞるとその方向へ突進・連続攻撃、右下のボタンで特殊攻撃', '階の敵を全滅させると出口が開き、4・10・20階にはボス', '拾った装備は鍛冶場で装備・分解・強化、保管庫の物だけが死後も残る'],
-    },
-    wip: true, // 개발 중: 맨 아래에 흐리게, 버튼은 '개발 중'
   },
 ];
 
