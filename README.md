@@ -13,6 +13,7 @@
 | [여기요!](https://github.com/woomars/yeogiyo) | 같은 메뉴가 딱 5개면 벨을 누르는 반응 속도 카드 게임 | https://woomars.github.io/yeogiyo/ |
 | [목숨걸고 투자](https://github.com/woomars/stock-rpg) | 실제 주가로 기업 몬스터를 쓰러뜨리는 로그라이크 | https://woomars.github.io/stock-rpg/ |
 | [10년 모의 투자](https://github.com/woomars/stock-game) | 실제 시세로 하는 개인용 모의 투자 | https://woomars.github.io/stock-game/ |
+| [탱크](https://github.com/woomars/tank) | 폰을 조준경 삼아 몸을 돌려 포탑을, 폰을 기울여 포신을 움직이는 팀 전차전 | https://woomars.github.io/tank/ |
 
 개인 재미를 위한 비상업 프로젝트입니다. 메뉴 화면은 외부 라이브러리나 글꼴 없이 만들었고, 카드 그림은 각 게임의 첫 화면을 찍은 것입니다. 게임마다 쓴 라이브러리·소리·데이터의 출처와 라이선스는 각 게임 저장소의 README에 있습니다. 메뉴 화면의 코드와 직접 만든 그림(아이콘·국기·스크린샷)은 MIT 라이선스([LICENSE](LICENSE))이고, 스크린샷에 보이는 기업 로고·글꼴 같은 제3자 요소와 각 게임의 자료는 그 게임 저장소의 README와 LICENSE를 따릅니다.
 
@@ -31,6 +32,7 @@
 | [Excuse Me!](https://github.com/woomars/yeogiyo) | A reflex card game: ring the bell when exactly 5 of the same dish show | https://woomars.github.io/yeogiyo/ |
 | [Invest or Die](https://github.com/woomars/stock-rpg) | A roguelike where you slay corporate monsters with real stock prices | https://woomars.github.io/stock-rpg/ |
 | [10-Year Mock Investing](https://github.com/woomars/stock-game) | Personal paper trading with real market prices | https://woomars.github.io/stock-game/ |
+| [Tank](https://github.com/woomars/tank) | A team tank battle with your phone as the gunsight: turn your body to traverse the turret, tilt the phone to raise the gun | https://woomars.github.io/tank/ |
 
 A personal, non-commercial project. Each game's repository README lists the libraries, sounds and data it uses and their licenses. The menu's code and original artwork (icons, flags, screenshots) are under the MIT License ([LICENSE](LICENSE)); third-party elements visible in the screenshots, such as company logos and fonts, and each game's material follow that game's README and LICENSE.
 
@@ -49,5 +51,6 @@ A personal, non-commercial project. Each game's repository README lists the libr
 | [すみません！](https://github.com/woomars/yeogiyo) | 同じメニューがちょうど5つになったらベルを押す反射神経カードゲーム | https://woomars.github.io/yeogiyo/ |
 | [命がけ投資](https://github.com/woomars/stock-rpg) | 実際の株価で企業モンスターを倒すローグライク | https://woomars.github.io/stock-rpg/ |
 | [10年模擬投資](https://github.com/woomars/stock-game) | 実際の相場で遊ぶ個人用の模擬投資 | https://woomars.github.io/stock-game/ |
+| [タンク](https://github.com/woomars/tank) | スマホを照準器にして、体を回して砲塔を、スマホを傾けて砲身を動かすチーム戦車戦 | https://woomars.github.io/tank/ |
 
 個人の非商用プロジェクトです。各ゲームで使っているライブラリ・音・データの出典とライセンスは、それぞれのリポジトリの README にあります。 メニュー画面のコードと自作の画像（アイコン・国旗・スクリーンショット）は MIT License（[LICENSE](LICENSE)）です。スクリーンショットに写る企業ロゴやフォントなどの第三者の要素と各ゲームの素材は、それぞれのリポジトリの README と LICENSE に従います。

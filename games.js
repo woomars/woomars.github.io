@@ -151,6 +151,28 @@ var GAMES = [
       rules: ['開始資金と開始日を決める', '韓国・米国の400銘柄を売買', '投資記録で腕前を比べる'],
     },
   },
+  {
+    id: 'tank',
+    title: '탱크',
+    pitch: '폰을 조준경 삼아 몸을 돌려 포탑을, 폰을 기울여 포신을 움직이는 팀 전차전',
+    goal: '제한 시간 안에 더 많이 격파하거나 적 팀 전멸시키기',
+    rules: ['방 번호·QR로 북 팀 대 남 팀 최대 3:3, 빈 자리는 봇', '화면 왼쪽·오른쪽 반을 눌러 밀면 그쪽 캐터필러 주행', '조준경 거리 눈금과 리드로 직접 보정해 쏘고, 정찰병으로 숨은 적 찾기'],
+    tags: ['1~6명', '인터넷 대전', '봇 대전', '가로 화면', '액션'],
+    url: 'https://woomars.github.io/tank/',
+    en: {
+      title: 'Tank',
+      pitch: 'A team tank battle with your phone as the gunsight: turn your body to traverse the turret, tilt the phone to raise the gun',
+      goal: 'Score the most kills before time runs out, or wipe out the enemy team',
+      rules: ['North vs. South, up to 3 on 3 by room number or QR; empty seats are bots', 'Press and push the left or right half of the screen to drive that track', 'Correct by hand with the scope range marks and lead; send scouts to find hidden enemies'],
+    },
+    ja: {
+      title: 'タンク',
+      pitch: 'スマホを照準器にして、体を回して砲塔を、スマホを傾けて砲身を動かすチーム戦車戦',
+      goal: '制限時間内にもっと多く撃破するか、敵チームを全滅させる',
+      rules: ['ルーム番号・QRで北チーム対南チーム最大3対3、空き席はボット', '画面の左半分・右半分を押してスライドすると、その側の履帯で走行', 'スコープの距離目盛りとリードで手動補正して撃ち、偵察兵で隠れた敵を探す'],
+    },
+    wip: true, // 개발 중: 목록 맨 아래, 카드에 '개발 중' 표시
+  },
 ];
 
 // 키워드 번역. 인원(예: '2~10명')은 자동으로 옮기고, 나머지 키워드는 여기서 찾는다(빠지면 테스트가 잡음).
