@@ -151,6 +151,28 @@ var GAMES = [
       rules: ['開始資金と開始日を決める', '韓国・米国の400銘柄を売買', '投資記録で腕前を比べる'],
     },
   },
+  {
+    id: 'tank-tactics',
+    title: '전차 작전',
+    pitch: '체스 묘수 풀이처럼 정해진 전차 부대로 적진을 돌파하는 실시간 전술 퍼즐. 선을 그어 이동시키고, 멈춰서 명령을 고친다',
+    goal: '적 전차를 모두 파괴하기',
+    rules: ['아래 카드로 전차를 고르고(옆으로 그으면 여러 대) 지도에 선을 그어 이동', '이동 중에도 가까운 적을 자동 사격, 적을 누르면 공격 목표 지정', '화면을 누르면 멈춰서 명령 수정, 정면은 단단하고 측면·후면은 약함'],
+    tags: ['1명', '세로 화면', '전략', '퍼즐'],
+    url: 'https://woomars.github.io/tank-tactics/',
+    en: {
+      title: 'Tank Tactics',
+      pitch: 'A real-time tank tactics puzzle, like solving a chess problem with a fixed squad: draw routes, pause and revise your orders',
+      goal: 'Destroy every enemy tank',
+      rules: ['Pick tanks from the bottom cards (swipe for several) and draw a route on the map to move', 'Tanks fire at the nearest enemy on the move; tap an enemy to set the target', 'Tap the screen to pause and revise orders; armor is strong in front, weak on the sides and rear'],
+    },
+    ja: {
+      title: '戦車作戦',
+      pitch: 'チェスの詰め問題のように、決まった戦車部隊で敵陣を突破するリアルタイム戦術パズル。線を引いて移動し、止めて命令を修正する',
+      goal: '敵戦車をすべて撃破',
+      rules: ['下のカードで戦車を選び（なぞると複数）、地図に線を引いて移動', '移動中も近くの敵を自動で撃つ。敵をタップで攻撃目標に指定', '画面をタップで一時停止して命令を修正。正面は堅く、側面・後面は弱い'],
+    },
+    wip: true, // 개발 중: 목록 맨 아래, 카드에 '개발 중' 표시
+  },
 ];
 
 // 키워드 번역. 인원(예: '2~10명')은 자동으로 옮기고, 나머지 키워드는 여기서 찾는다(빠지면 테스트가 잡음).
@@ -168,6 +190,8 @@ var GAME_TAGS = {
   '모의 투자': { en: 'Paper trading', ja: '模擬投資' },
   '실제 시세': { en: 'Real market data', ja: '実際の相場' },
   '액션': { en: 'Action', ja: 'アクション' },
+  '전략': { en: 'Strategy', ja: '戦略' },
+  '퍼즐': { en: 'Puzzle', ja: 'パズル' },
 };
 
 // 게임 g 를 언어 lang('ko'|'en'|'ja')으로 옮긴 카드 내용. 영어·일본어 칸(g.en, g.ja)이 없으면 한국어 그대로.
