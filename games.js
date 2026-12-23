@@ -152,25 +152,26 @@ var GAMES = [
     },
   },
   {
-    id: 'tank-tactics',
-    title: '탱크',
-    pitch: '체스 묘수 풀이처럼 정해진 전차 부대로 적진을 돌파하는 실시간 전술 퍼즐. 선을 그어 이동시키고, 멈춰서 명령을 고친다',
-    goal: '적 전차를 모두 파괴하기',
-    rules: ['아래 카드로 전차를 고르고(옆으로 그으면 여러 대) 지도에 선을 그어 이동', '이동 중에도 가까운 적을 자동 사격, 적을 누르면 공격 목표 지정', '화면을 누르면 멈춰서 명령 수정, 정면은 단단하고 측면·후면은 약함'],
-    tags: ['1명', '세로 화면', '전략', '퍼즐'],
-    url: 'https://woomars.github.io/tank-tactics/',
+    id: 'wind-path',
+    title: '바람길',
+    pitch: '손끝으로 바람을 쓸어 종이비행기를 띄우고, 호수와 숲, 노을과 밤하늘을 구경하는 힐링 비행',
+    goal: '점수 없이 풍경을 느긋하게 즐기기',
+    rules: ['화면을 쓸면 그 방향으로 바람이 불고, 빠르게 쓸수록 세진다', '위로 쓸면 높이 올라 노을과 별이 뜬 밤하늘을 만난다', '손을 떼면 바람이 알아서 비행기를 데려간다'],
+    tags: ['1명', '키보드 지원', '3D 비행', '힐링'],
+    url: 'https://woomars.github.io/wind-path/',
     en: {
-      title: 'Tank',
-      pitch: 'A real-time tank tactics puzzle, like solving a chess problem with a fixed squad: draw routes, pause and revise your orders',
-      goal: 'Destroy every enemy tank',
-      rules: ['Pick tanks from the bottom cards (swipe for several) and draw a route on the map to move', 'Tanks fire at the nearest enemy on the move; tap an enemy to set the target', 'Tap the screen to pause and revise orders; armor is strong in front, weak on the sides and rear'],
+      title: 'Wind Path',
+      pitch: 'A relaxing flight: brush the wind with your fingertip to carry a paper plane over lakes and forests, into sunset and starry night',
+      goal: 'No score: just enjoy the view',
+      rules: ['Swipe and the wind blows that way; swipe faster for a stronger wind', 'Swipe up to climb into the sunset and a sky full of stars', 'Let go and the wind carries the plane by itself'],
     },
     ja: {
-      title: 'タンク',
-      pitch: 'チェスの詰め問題のように、決まった戦車部隊で敵陣を突破するリアルタイム戦術パズル。線を引いて移動し、止めて命令を修正する',
-      goal: '敵戦車をすべて撃破',
-      rules: ['下のカードで戦車を選び（なぞると複数）、地図に線を引いて移動', '移動中も近くの敵を自動で撃つ。敵をタップで攻撃目標に指定', '画面をタップで一時停止して命令を修正。正面は堅く、側面・後面は弱い'],
+      title: '風の道',
+      pitch: '指先で風をなでて紙飛行機を飛ばし、湖と森、夕焼けと夜空を眺める癒やしのフライト',
+      goal: '点数なし、景色をゆったり楽しむ',
+      rules: ['画面をなぞるとその方向へ風が吹き、速くなぞるほど強くなる', '上へなぞると高く昇り、夕焼けと星空に出会える', '指を離せば風が紙飛行機を運んでくれる'],
     },
+    shotWait: 14000, // 3D 풍경이 다 만들어질 때까지 기다렸다 찍는다(shoot.mjs)
     wip: true, // 개발 중: 목록 맨 아래, 카드에 '개발 중' 표시
   },
 ];
@@ -189,9 +190,8 @@ var GAME_TAGS = {
   '실제 주가': { en: 'Real stock prices', ja: '実際の株価' },
   '모의 투자': { en: 'Paper trading', ja: '模擬投資' },
   '실제 시세': { en: 'Real market data', ja: '実際の相場' },
+  '힐링': { en: 'Relaxing', ja: '癒やし' },
   '액션': { en: 'Action', ja: 'アクション' },
-  '전략': { en: 'Strategy', ja: '戦略' },
-  '퍼즐': { en: 'Puzzle', ja: 'パズル' },
 };
 
 // 게임 g 를 언어 lang('ko'|'en'|'ja')으로 옮긴 카드 내용. 영어·일본어 칸(g.en, g.ja)이 없으면 한국어 그대로.
